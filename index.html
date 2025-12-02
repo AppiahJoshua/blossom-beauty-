@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>About — Blossom Beauty</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;700&family=Playfair+Display:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="topnav" id="myTopnav">
+      <div class="logo">
+        <img
+          src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+          alt="Blossom logo"
+        />
+        <a href="index.html">Blossom</a>
+      </div>
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About</a>
+      <a href="services.html">Services</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+      <a href="javascript:void(0);" class="icon" onclick="toggleNav()">☰</a>
+    </div>
+
+    <main>
+      <section class="hero" style="padding: 40px 8%">
+        <div>
+          <h1>Our Story</h1>
+          <p>
+            Founded in 2018 with a mission to make premium beauty accessible,
+            Blossom blends science-backed skincare with calming rituals.
+          </p>
+        </div>
+        <div>
+          <img
+            src="https://images.unsplash.com/photo-1544006659-f0b21884ce1d?q=80&w=1000&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+            alt="Salon interior"
+            style="width: 100%; border-radius: 10px"
+          />
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Team</h2>
+        <ul style="padding-left: 18px; margin-top: 12px">
+          <li><strong>Appiah Joshua</strong> — Founder & Lead Aesthetician</li>
+          <li><strong>Emilia Mensah</strong> — Senior Makeup Artist</li>
+          <li><strong>Comfort A.</strong> — Massage Therapist</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Milestones</h2>
+        <ol style="margin-top: 12px; padding-left: 18px">
+          <li>2018 — Blossom launches first boutique studio</li>
+          <li>2019 — Launched signature facial line</li>
+          <li>2022 — Expanded to two locations</li>
+        </ol>
+      </section>
+    </main>
+
+    <footer>
+      <div style="display: flex; justify-content: space-between">
+        <div>© Blossom Beauty</div>
+        <div><a href="contact.html">Contact</a></div>
+      </div>
+    </footer>
+
+    <script>
+      function toggleNav() {
+        var x = document.getElementById("myTopnav");
+        if (x.className === "topnav") {
+          x.className += " responsive";
+        } else {
+          x.className = "topnav";
+        }
+      }
+    </script>
+  </body>
+</html>

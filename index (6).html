@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact — Blossom Beauty</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;700&family=Playfair+Display:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="topnav" id="myTopnav">
+      <div class="logo">
+        <img
+          src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+          alt="Blossom logo"
+        />
+        <a href="index.html">Blossom</a>
+      </div>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html" class="active">Contact</a>
+      <a href="javascript:void(0);" class="icon" onclick="toggleNav()">☰</a>
+    </div>
+
+    <main>
+      <section class="section">
+        <h1>Contact & Bookings</h1>
+        <div class="contact-wrap">
+          <aside style="background: #fff; padding: 18px; border-radius: 10px">
+            <h3>Visit Us</h3>
+            <p>12 Rose Ave, Osu, Accra</p>
+            <p><strong>Phone:</strong> +233 593328077</p>
+            <p><strong>Email:</strong> hello@blossom.com</p>
+
+            <h4 style="margin-top: 14px">Opening Hours</h4>
+            <ul style="padding-left: 18px">
+              <li>Mon - Fri: 9:00 — 19:00</li>
+              <li>Sat: 9:00 — 17:00</li>
+              <li>Sun: Closed</li>
+            </ul>
+          </aside>
+
+          <form
+            class="contact-form"
+            style="background: #fff; padding: 18px; border-radius: 10px"
+            action="#"
+            method="post"
+            aria-label="Booking form"
+          >
+            <label for="name">Full name</label>
+            <input
+              id="name"
+              name="name"
+              required
+              placeholder="Your full name"
+            />
+
+            <label for="email">Email</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              required
+              placeholder="you@example.com"
+            />
+
+            <label for="service">Service</label>
+            <select id="service" name="service" required>
+              <option value="">Select a service</option>
+              <option>Signature Facial</option>
+              <option>Glow Peel</option>
+              <option>Makeup</option>
+              <option>Massage</option>
+            </select>
+
+            <label for="message">Message / Preferred date & time</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Hi, I'd like to book..."
+              required
+            ></textarea>
+
+            <button
+              class="cta"
+              type="submit"
+              style="border: none; cursor: pointer"
+            >
+              Send Booking
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div style="display: flex; justify-content: space-between">
+        <div>© Blossom Beauty</div>
+        <div><a href="#">Privacy</a> • <a href="#">Terms</a></div>
+      </div>
+    </footer>
+
+    <script>
+      function toggleNav() {
+        var x = document.getElementById("myTopnav");
+        if (x.className === "topnav") {
+          x.className += " responsive";
+        } else {
+          x.className = "topnav";
+        }
+      }
+    </script>
+  </body>
+</html>

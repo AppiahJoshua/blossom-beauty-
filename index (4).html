@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Gallery — Blossom Beauty</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;700&family=Playfair+Display:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="topnav" id="myTopnav">
+      <div class="logo">
+        <img
+          src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+          alt="Blossom logo"
+        />
+        <a href="index.html">Blossom</a>
+      </div>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="gallery.html" class="active">Gallery</a>
+      <a href="contact.html">Contact</a>
+      <a href="javascript:void(0);" class="icon" onclick="toggleNav()">☰</a>
+    </div>
+
+    <main>
+      <section class="section">
+        <h1>Our Work</h1>
+        <p style="margin-bottom: 12px">
+          A curated selection of client looks & treatment results.
+        </p>
+
+        <div class="gallery-grid">
+          <figure>
+            <img
+              src="https://images.unsplash.com/photo-1517849845537-4d257902454a?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+              alt="Before and after skin treatment"
+            />
+            <figcaption>Signature Facial result</figcaption>
+          </figure>
+
+          <figure>
+            <img
+              src="https://images.unsplash.com/photo-1504198453319-5ce911bafcde?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+              alt="Makeup look"
+            />
+            <figcaption>Evening glam</figcaption>
+          </figure>
+
+          <figure>
+            <img
+              src="https://images.unsplash.com/photo-1540202404-1b1b816f6a89?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+              alt="Studio interior"
+            />
+            <figcaption>Our studio</figcaption>
+          </figure>
+
+          <figure>
+            <img
+              src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+              alt="Skincare product"
+            />
+            <figcaption>Premium products</figcaption>
+          </figure>
+          <!-- Add more figures as needed -->
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div style="display: flex; justify-content: space-between">
+        <div>© Blossom Beauty</div>
+        <div><a href="contact.html">Contact</a></div>
+      </div>
+    </footer>
+
+    <script>
+      function toggleNav() {
+        var x = document.getElementById("myTopnav");
+        if (x.className === "topnav") {
+          x.className += " responsive";
+        } else {
+          x.className = "topnav";
+        }
+      }
+    </script>
+  </body>
+</html>
